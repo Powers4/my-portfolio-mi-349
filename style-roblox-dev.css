@@ -1,0 +1,320 @@
+:root {
+  /* https://coolors.co/5f758e-001242-dfa02c-edf5ff-d66b31 */
+  --pale-blue: #dbeaff;
+  --grey-blue: #abc7e9;
+  --dark-blue: #001242;
+  --bright-orange: #d66b31;
+  --super-white: #edf5ff;
+  --tannish: #c49b6d;
+  --page-margin: 5rem;
+  font-size: 16px;
+}
+
+/* e1874c */
+
+/* General styling, Nunito font family for the whole doc, 0 padding 0 margin, background a neutral pale blue */
+body {
+  display: grid;
+  background: var(--pale-blue);
+  padding: 0;
+  margin: 0;
+  font-family: "Nunito", Times, serif;
+}
+
+/* Header section, includes the top bar with logo and smile image, as well as the navigation bar */
+header {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  background: linear-gradient(var(--bright-orange), var(--dark-blue) 47%);
+  color: var(--dark-blue);
+  border-radius: 0 0 5rem 5rem / 0 0 1.3rem 1.3rem;
+  padding: 0;
+  margin: 0;
+}
+
+.left-side {
+  justify-self: start;
+}
+.right-side {
+  justify-self: end;
+}
+#logo {
+  border-radius: 0 0 1.3rem 0;
+}
+#smile {
+  border-radius: 0 0 0 1.3rem;
+}
+
+/* Navigation bar, includes the list of links with a dark blue background and rounded corners */
+nav {
+  grid-column: 1/3;
+}
+nav ul {
+  display: grid;
+  width: fit-content;
+  grid-template-columns: repeat(3, 1fr);
+  background-color: var(--dark-blue);
+  padding: 1rem 0 1rem;
+  margin: 0 auto;
+  border-radius: 0 0 5rem 5rem / 0 0 1.3rem 1.3rem;
+}
+
+/* The navigation links, made white and increased size*/
+nav ul li a {
+  color: var(--super-white);
+  text-decoration: none;
+  font-size: 2rem;
+  padding: 1rem 2rem;
+  cursor: pointer;
+}
+
+/* Inline link distinction and hover effects */
+.inline-link,
+.astra-life {
+  color: var(--bright-orange);
+  text-decoration: none;
+}
+.inline-link:hover,
+nav ul li a:hover,
+.astra-life:hover {
+  color: var(--tannish);
+}
+
+/* A small margin for the main content, makes the stuff not touch the walls */
+main {
+  display: grid;
+  margin: 3rem var(--page-margin);
+}
+
+#about {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin: 0 auto;
+}
+#projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6em;
+  margin: 0 auto;
+}
+
+/* Using #luau-logo, overlay the logo on top of the Roblox Game paragraph, without using HTML. Make the logo 50% transparent, with a top-left to bottom-right diagonal fade to 100% transparency. */
+
+/* Styled #luau-logo in style.css to overlay the Roblox Game paragraph at 50% opacity, fading to fully transparent diagonally from top-left to bottom-right. No HTML was changed. git diff --check passed. */
+
+/* I'm pretty sure this just slams the logo on top of the webpage, so I'm going to keep the opacity parameters and comment the rest. */
+/* #projects > article:first-of-type {
+  position: relative;
+} */
+.roblox-luau {
+  display: grid;
+  width: fit-content;
+}
+#roblox-game-text {
+  grid-column: 1;
+  grid-row: 1;
+}
+#luau-logo {
+  /* position: absolute;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 1; */
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+  justify-self: end;
+  opacity: 0.3;
+  -webkit-mask-image: linear-gradient(to bottom right, #000, transparent);
+  mask-image: linear-gradient(to bottom right, #000, transparent);
+}
+
+/* Font change for any h2's and the Hero */
+h2,
+#hero {
+  font-family: "Jost", Times, sans-serif;
+}
+
+/* Font change for any h3's, the goal, and any bold text */
+h3,
+#goal,
+b {
+  font-family: "Sora", Times, sans-serif;
+}
+
+/* Copilot Prompt: Make the phone and goal not overlap in the grid cell; Place the goal stacked above the phone with about 1.5em space between them */
+
+/* Return: Wrapped the goal and phone video in a right-column container and stacked them vertically with a 1.5em gap. Both remain centered, and the goal’s text alignment is unchanged. git diff --check passed. */
+
+/* I used Copilot here because I wasn't sure if there were a better way to achieve this layout without using a <div> flexbox container. Turns out, Copilot thought the same */
+.phone-and-goal {
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5em;
+}
+
+/* Background for h3's and the goal */
+h3,
+#goal {
+  background: var(--super-white);
+}
+
+/* Phone stylistic adjustments */
+.phone {
+  background-color: #383f51;
+  padding: 0.3rem;
+  border-radius: 1.1rem;
+  margin: 0;
+}
+
+/* H2s */
+h2 {
+  grid-column: 1/3;
+  font-size: 3em;
+  padding: 0;
+  margin: 1rem 0;
+  /*the slim line under any h2 */
+  border-bottom: 1px solid var(--dark-blue);
+}
+h2.projects-title {
+  margin-top: 0.5rem;
+}
+
+/* Slogan */
+#hero {
+  font-size: 1em;
+  text-align: center;
+  font-weight: 400;
+  background: 0;
+  /* border: 0.12em solid var(--dark-blue);
+  border-radius: 3rem; */
+  padding: 1rem;
+  margin: 0 1rem;
+  border-image: url("images-and-videos/IV-Logo-black.png") 30 /
+  19px round;
+}
+
+/* H3s, a box with rounded top corners, makes more use of the orange */
+h3 {
+  width: fit-content;
+  text-align: left;
+  font-size: 1.3em;
+  padding: 0.5em 0.5em 0;
+  margin: 1rem 0 0;
+  color: var(--bright-orange);
+  background: var(--super-white);
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+/* Goal, a rounded box with centered text and a tannish color */
+#goal {
+  display: flex;
+  flex-direction: column;
+  max-width: 20ch;
+  font-size: 1.5em;
+  text-align: center;
+  color: var(--tannish);
+  background: rgb(237 245 255 / 85%);
+  border: 0.12em solid var(--dark-blue);
+  border-radius: 3rem;
+  padding: 1rem;
+  margin: 0 1rem 0;
+}
+
+/* Body text */
+.body-text {
+  align-self: start;
+  font-size: 1.05em;
+  max-width: 60ch;
+  margin: 0;
+  background: var(--grey-blue);
+  padding: 1.5rem;
+  border-radius: 1rem;
+}
+
+/* Body text with an h3 above it, unrounding the top corners */
+.with-h3 {
+  border-radius: 0 0 1rem 1rem;
+}
+
+/* Paragraphs */
+p {
+  font-size: 1em;
+  line-height: 1.5;
+}
+
+/* Bold text */
+b {
+  color: var(--bright-orange);
+  font-weight: bold;
+  font-size: 1.1em;
+}
+/* Goal title? Down here for stacking reasons */
+#goal-text {
+  font-size: 1.7em;
+}
+/* Contact info */
+.contact-info {
+  padding: 0;
+}
+
+/* Footer */
+footer {
+  font-size: 0.8em;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* Copilot Prompt: Add media queries that change the grid layouts to whether you're using a phone vs pc. Don't touch the HTML! You are allowed to move around any existing code if you need to place it in the query. */
+
+/* Return: Added a mobile breakpoint at 700px in style.css. On smaller screens, the About and Projects grids switch to one column, the goal-and-phone group moves into that column, and the navigation and text sizing adapt for narrow widths. Desktop layouts remain unchanged.
+No HTML was changed. git diff --check passed. */
+@media (max-width: 700px) {
+  :root {
+    --page-margin: 1rem;
+  }
+
+  main {
+    margin: 2rem var(--page-margin);
+  }
+
+  #about,
+  #projects {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  #about > h2,
+  #projects > h2 {
+    grid-column: 1;
+  }
+
+  .phone-and-goal {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .body-text {
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  nav ul {
+    width: 100%;
+    box-sizing: border-box;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  nav ul li a {
+    display: block;
+    padding: 0.75rem 0.25rem;
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  #hero {
+    font-size: 1.8em;
+  }
+}
