@@ -13,7 +13,7 @@
       rel="stylesheet"
     />
   </head>
-  <body>
+  <body class="portfolio">
     <header>
       <nav>
         <ul>
@@ -27,7 +27,7 @@
       <a href="#home" class="left-side">
         <img
           id="logo"
-          src="images-and-videos/IV-Logo-outline-black.png"
+          src="images-and-videos/IV-Logo-white.png"
           alt="Powers, IV Logo"
           width="90"
       /></a>
@@ -39,30 +39,28 @@
           width="90"
       /></a>
       <section id="home">
-        <h1 id="hero"><b>Powers.</b> I want to change lives with design.</h1>
+        <h1 id="hero">
+          <a class="hero-project-link" href="#projects"><b>Powers.</b></a>
+        </h1>
+        <h1 id="hero">I want to change lives with design.</h1>
       </section>
       <section id="about">
         <h2>About</h2>
         <article class="body-text">
           <p>
-            I am an Information Science student at Michigan State University,
-            with a passion for design. I have always been enraptured by the
-            concept of sending a message through design, whether that be the
-            <a class="inline-link" href="https://www.apple.com">Apple</a>
-            Ecosystem and its theme of an elegant, sleek future, or even the
-            homey and welcoming design of an
-            <a class="inline-link" href="https://www.applebees.com/en"
-              >Applebee's</a
-            >. Both of those ideas are communicated expertly and covertly, akin
-            to an art. I want to be that artist.
+            I'm an Information Science major at MSU with a passion for design.
+            My designs aim to impact hearts and minds—my favorite displays of
+            creativity are both felt and seen.
           </p>
           <p>
-            I have completed multiple internships throughout my academic career,
-            two of which being coding training under Apple; we were tasked with
-            designing and developing prototypes of deployable app ideas, while
-            learning Apple's programming language, Swift. I am currently using
-            this previous experience to develope a game on Roblox with several
-            peers, learning LuaU along the way.
+            I have done many internships in my academic career, two of which I
+            worked on a prototype app design. That project, AstraLife, inspired
+            me to create meaningful design that connects individuals.
+          </p>
+          <p>
+            I am using this previous experience to develop a Roblox game with
+            peers. I apply design principles with Luau and Generative AI to make
+            something more than slop.
           </p>
         </article>
         <div class="phone-and-goal">
@@ -81,55 +79,78 @@
       </section>
       <section id="projects">
         <h2 class="projects-title">Projects</h2>
-        <article>
-          <h3>
-            <a href="roblox-dev.html">Roblox Game</a>
-          </h3>
-          <div class="roblox-luau">
-            <p id="roblox-game-text" class="body-text with-h3">
+        <article class="project-card">
+          <a
+            class="project-thumbnail"
+            href="projects/roblox-dev.html"
+            aria-label="Roblox Game project"
+          >
+            <img src="images-and-videos/Luau-Logo.png" alt="Luau logo" />
+          </a>
+          <div class="project-copy">
+            <h3>
+              <a href="projects/roblox-dev.html">Roblox Game</a>
+            </h3>
+            <p class="body-text">
               A social interaction game with a focus on emergent gameplay and
               leisure time with friends. I have found that building in
-              <a class="inline-link" href="https://www.roblox.com">Roblox</a> is
-              actually very complex and interesting; they provide you a
+              <a class="inline-link" href="https://www.roblox.com">Roblox</a>
+              is actually very complex and interesting; they provide you a
               multitude of tools and resources to use however you see fit--
               almost like a canvas.
               <a class="inline-link" href="https://www.luau.org">LuaU</a> is the
               same way; it gives you dynamic visual feedback to any change you
               make, in nearly real-time. Very intuitive and fun.
             </p>
-            <img
-              id="luau-logo"
-              src="images-and-videos/Luau-Logo.png"
-              alt="LuaU Logo"
-              width="150"
-            />
           </div>
         </article>
-        <article>
-          <h3>
-            <a href="astralife.html">AstraLife</a>
-          </h3>
-          <p class="body-text with-h3">
-            <a class="astra-life" href="#astra-life">AstraLife</a> is a project
-            I worked on during an internship at Apple, where we were tasked with
-            designing and developing prototypes of deployable app ideas. My team
-            proposed an idea for an Augmented Reality social application,
-            AstraLife, where users could virtually customize their environment
-            and interact with others in their local community.
-          </p>
+        <article class="project-card">
+          <a
+            class="project-thumbnail"
+            href="projects/astralife.html"
+            aria-label="AstraLife project"
+          >
+            <img
+              src="images-and-videos/AstraLife-Logo.png"
+              alt="AstraLife logo"
+            />
+          </a>
+          <div class="project-copy">
+            <h3>
+              <a href="projects/astralife.html">AstraLife</a>
+            </h3>
+            <p class="body-text">
+              AstraLife is a project I worked on during an internship at Apple.
+              We spent every day designing and developing prototypes of
+              deployable app ideas. My team proposed an idea for an alternate
+              format social app—AstraLife. AstraLife would be the newest form of
+              social platform: alternate realities.
+            </p>
+          </div>
         </article>
-        <article>
-          <h3>This Portfolio</h3>
-          <div class="body-text with-h3">
-            <p>
-              I want to use this portfolio as a baseline to springboard into
-              multiple different opportunites, learning how to hone a
-              programming-based mindset, and become a self-sustained developer.
-            </p>
-            <p>
-              This portfolio should serve as a showcase of my skills and
-              experiences.
-            </p>
+        <article class="project-card">
+          <a
+            class="project-thumbnail"
+            aria-label="IV Logo"
+          >
+            <img
+              src="images-and-videos/IV-Logo-gradient.png"
+              alt="IV Logo White"
+            />
+          </a>
+          <div class="project-copy">
+            <h3>This Portfolio</h3>
+            <div class="body-text">
+              <p>
+                I want to use this portfolio as a springboard for different
+                opportunities. As a baseline for learning a programming-based
+                mindset. As a tool to become a self-sustained developer.
+              </p>
+              <p>
+                This portfolio should serve as a showcase of my skills and
+                experiences.
+              </p>
+            </div>
           </div>
         </article>
       </section>

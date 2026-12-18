@@ -13,22 +13,37 @@ I am using this previous experience to develop a Roblox game with peers. I apply
 <!-- I have completed multiple internships throughout my academic career, two of which being coding training under Apple; we were tasked with designing and developing prototypes of deployable app ideas, while learning Apple's programming language, Swift. I am currently using this previous experience to develope a game on Roblox with several peers, learning LuaU along the way. -->
 
 ## Projects
+
 ### Roblox Game
 A social interaction game with a focus on emergent gameplay and leisure time with friends
-### AstraLife
-AstraLife is a project I worked on during an internship at Apple, where we were tasked with designing and developing prototypes of deployable app ideas. My team proposed an idea for an Augmented Reality social application, AstraLife,where users could virtually customize their environment and interact with others in their local community.
-### This Portfolio
-I want to use this portfolio as a baseline to springboard into multiple different opportunites, learning how to hone a programming-based mindset, and become a self-sustained developer
 
+### AstraLife
+<!-- AstraLife is a project I worked on during an internship at Apple, where we were tasked with designing and developing prototypes of deployable app ideas. My team proposed an idea for an Augmented Reality social application, AstraLife,where users could virtually customize their environment and interact with others in their local community. -->
+AstraLife is a project I worked on during an internship at Apple. We spent every day designing and developing prototypes of deployable app ideas. My team proposed an idea for an alternate format social app. This app, AstraLife, would be the newest form of social platform: alternate realities. 
+
+### This Portfolio
+I want to use this portfolio as a springboard for different opportunities.  As a baseline for learning a programming-based mindset. As a tool to become a self-sustained developer.
+
+This portfolio should serve as a showcase of my skills and experiences.
+
+This portfolio should serve as a showcase of my skills and experiences.
 ## Contact
 Powers Thornton, IV
 thorn229@msu.edu
 powersthornton4@gmail.com
 
+# ####################################
+
 # AstraLife Page
 
-An Augmented Reality social platform.
+## AstraLife Lander
+The future of social interaction.
 
-AstraLife will connect users through 
+## Description
+AstraLife is a project I worked on during an internship at Apple. We spent every day designing and developing prototypes of deployable app ideas. My team proposed an idea for an alternate format social app—AstraLife. AstraLife would be the newest form of social platform: alternate realities.
+
+
+
+# ####################################
 
 # Roblox Page
