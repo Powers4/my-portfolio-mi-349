@@ -12,9 +12,26 @@
       href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Sora:wght@100..800&display=swap"
       rel="stylesheet"
     />
+    <script src="utilities.js"></script>
   </head>
   <body class="portfolio">
-    <header>
+    <button
+      id="light-dark-mode-toggle"
+      class="icon-button"
+      aria-label="Toggle light/dark mode"
+    >
+      <img
+        src="images-and-videos/Light-Dark-Mode-Icon.webp"
+        alt="Toggle light/dark mode"
+      />
+    </button>
+    <header class="header">
+      <a href="#home" class="left-side">
+        <img
+          id="logo"
+          src="images-and-videos/IV-Logo-white-blue.webp"
+          alt="Powers, IV Logo"
+      /></a>
       <nav class="dropdown-menu">
         <!-- <button
           id="nav-bar" class="icon-button"
@@ -34,24 +51,14 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-    </header>
-    <main>
-      <section id="logos">
-        <a href="#home" class="left-side">
-        <img
-          id="logo"
-          src="images-and-videos/IV-Logo-blue-white.webp"
-          alt="Powers, IV Logo"
-          width="90"
-      /></a>
       <a href="#home" class="right-side">
         <img
           id="smile"
           src="images-and-videos/smile.webp"
           alt="me smiling"
-          width="90"
       /></a>
-      </section>
+    </header>
+    <main>
       <section id="home">
         <h1 id="hero">
           <a class="hero-project-link" href="#projects"><b>Powers.</b></a>
