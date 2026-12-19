@@ -1,38 +1,50 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="The social platform for a digital world"
-    />
-    <link rel="stylesheet" href="style-astralife.css" />
-    <title>AstraLife</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="description" content="The start of something great"/>
+    <link rel="stylesheet" href="style-astralife.css"/>
+    <title>Powers, IV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
     <link
       href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Sora:wght@100..800&display=swap"
-      rel="stylesheet"
-    />
+      rel="stylesheet"/>
+    <script src="../utilities.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
   </head>
-  <body>
-    <header>
-      <nav>
-        <ul>
-          <li></li>
+  <body class="portfolio">
+    <header class="header">
+      <nav class="dropdown-menu">
+        <ul aria-label="Navigation menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <a href="../index.html" class="left-side">
+        <img
+          id="logo"
+          src="../images-and-videos/IV-Logo-white-blue.webp"
+          alt="Powers, IV Logo"/></a>
     </header>
-    <main>
-      <section>
-        <h1>AstraLife</h1>
-        <p>The future of social interaction</p>
-        </section>
-        <article>
-          <h3></h3>
-        </article>
+    <main class="main-content">
+      <div class="landing background" aria-hidden="true"></div>
+      <button
+      id="light-dark-mode-toggle"
+      class="icon-button"
+      aria-label="Toggle light/dark mode"
+    >
+      <img
+        src="../images-and-videos/Dark-Mode-Icon.webp"
+        alt="Toggle light/dark mode"/>
+    </button>
+      <section id="description">
       </section>
     </main>
+    <footer>
+      <p>Copyright &copy; 2026 Powers, IV</p>
+    </footer>
   </body>
 </html>

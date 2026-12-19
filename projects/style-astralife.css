@@ -1,0 +1,342 @@
+:root {
+  /* https://coolors.co/5f758e-001242-dfa02c-edf5ff-d66b31 */
+  --pale-blue: #dbeaff;
+  --grey-blue: #abc7e9;
+  --dark-blue: #001242;
+  --bright-orange: #F7732B;
+  --blue-off-white: #edf5ff;
+  --gold-yeller: #fabc3c;
+  --page-margin: 1rem;
+}
+/* e1874c */
+
+/* General styling, Nunito font family for the whole doc, 0 padding 0 margin, background a neutral pale blue */
+body {
+  display: grid;
+  background: var(--pale-blue);
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  font-family: "Nunito", Times, serif;
+}
+
+#light-dark-mode-toggle {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+#light-dark-mode-toggle img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+body.dark-mode #light-dark-mode-toggle img {
+  content: url("images-and-videos/Light-Mode-Icon.webp");
+}
+
+/* Header section, includes the top bar with logo and smile image, as well as the navigation bar */
+header {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-columns: auto 1fr auto;
+  align-items: start;
+  background: var(--dark-blue);
+  padding: 0;
+  margin: 0;
+}
+
+.left-side {
+  justify-self: start;
+}
+.right-side {
+  justify-self: end;
+}
+.logo {
+  display: inline-block;
+  width: 90px;
+  height: auto;
+}
+
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+} */
+
+/* Navigation bar, includes the list of links with a dark blue background */
+nav {
+  grid-column: 2;
+}
+nav ul {
+  display: grid;
+  width: fit-content;
+  grid-template-columns: repeat(3, 1fr);
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+}
+nav ul li {
+  list-style: none;
+}
+/* The navigation links, made white and increased size*/
+nav ul li a {
+  color: var(--blue-off-white);
+  font-family: "Jost", Times, sans-serif;
+  text-decoration: none;
+  transition: color 250ms ease;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  display: block;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+#logo {
+  display: inline-block;
+  width: 90px;
+  height: auto;
+  border-radius: 0 0 1.3rem 0;
+}
+
+/* Inline link distinction and hover effects */
+.inline-link,
+.astra-life,
+#projects h3 a {
+  color: var(--bright-orange);
+  text-decoration: none;
+  transition: color 250ms ease;
+}
+.inline-link,
+.astra-life {
+  font-weight: 400;
+}
+.inline-link:hover,
+nav ul li a:hover,
+.astra-life:hover,
+#projects h3 a:hover,
+#projects h3 a:focus-visible {
+  color: var(--gold-yeller);
+}
+
+/* A small margin for the main content, makes the stuff not touch the walls */
+/* 
+Prompt: *Do not edit .html*
+Give the <main> a top-down gradient background of 10% blue-off-white and 100% pale-blue. The gradient background should end at the bottom border of the h1.hero.
+
+Updated style.css with the top-down 10% blue-off-white to 100% pale-blue gradient. Where CSS anchor positioning is supported, it ends at the bottom of the second hero heading; HTML was not changed.
+After, resized border margins.
+*/
+main {
+  display: grid;
+  margin: 2rem var(--page-margin);
+  background: linear-gradient(to bottom, var(--blue-off-white) 10%, var(--pale-blue) 100%);
+}
+
+.main-content {
+  position: relative;
+  isolation: isolate;
+}
+
+.landing.background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to bottom, var(--dark-blue) 0%, var(--pale-blue) 100%);
+}
+
+/* Dark mode styles */
+main.dark-mode, body.dark-mode {
+  background-color: var(--dark-blue);
+}
+body.dark-mode header {
+  background: var(--grey-blue);
+}
+body.dark-mode h2 {
+  color: var(--blue-off-white);
+  border-bottom: 1px solid var(--blue-off-white);
+}
+body.dark-mode #contact p {
+  color: var(--blue-off-white);
+}
+body.dark-mode #logo {
+  content: url("images-and-videos/IV-Logo-blue-white.webp");
+}
+body.dark-mode .hero {
+  color: var(--blue-off-white);
+}
+
+section.body-text {
+  border: 2px solid var(--grey-blue);
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 2fr);
+  align-items: center;
+  gap: 0.75rem;
+  box-sizing: border-box;
+  padding: 1rem;
+  background: var(--blue-off-white);
+  border: 2px solid var(--grey-blue);
+  border-radius: 1rem;
+}
+.project-thumbnail {
+  display: block;
+  width: 10rem;
+  height: 10rem;
+  background-color: var(--pale-blue);
+  border-radius: 0.75rem;
+}
+.project-thumbnail img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 0.5rem;
+  object-fit: contain;
+}
+.project-thumbnail:focus-visible {
+  outline: 3px solid var(--dark-blue);
+  outline-offset: -3px;
+}
+.project-copy {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  text-align: left;
+}
+
+/* Font change for any h2's and the Hero */
+h2,
+.hero {
+  font-family: "Jost", Times, sans-serif;
+}
+
+/* Font change for any h3's, the goal, and any bold text */
+h3,
+#goal,
+b {
+  font-family: "Sora", Times, sans-serif;
+}
+
+/* Background for h3's and the goal */
+h3,
+#goal {
+  background: var(--blue-off-white);
+}
+
+/* H2s */
+h2 {
+  grid-column: 1;
+  font-size: 3em;
+  padding: 0;
+  margin: 1rem 0;
+  /*the slim line under any h2 */
+  border-bottom: 1px solid var(--dark-blue);
+}
+h2.projects-title {
+  margin-top: 0.5rem;
+}
+
+/* Slogan */
+.hero {
+  font-size: 2rem;
+  text-align: start;
+  font-weight: 400;
+  padding: .2rem 0;
+  margin: 0;
+}
+.hero-project-link {
+  color: var(--bright-orange);
+  text-decoration: none;
+  transition: color 250ms ease;
+}
+.hero-project-link b {
+  color: inherit;
+}
+.hero-project-link:hover,
+.hero-project-link:focus-visible {
+  color: var(--gold-yeller);
+}
+
+.hero-project-link:hover b,
+.hero-project-link:focus-visible b {
+  color: inherit;
+}
+
+/* H3s, a box with rounded top corners, makes more use of the orange */
+h3 {
+  width: fit-content;
+  text-align: left;
+  font-size: 1.5em;
+  padding: 0.5em 0.5em 0;
+  margin: 1rem 0 0;
+  color: var(--bright-orange);
+  background: var(--blue-off-white);
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+/* Body text */
+.body-text {
+  align-self: start;
+  font-size: 0.95rem;
+  max-width: 60ch;
+  margin: 0;
+  background: var(--blue-off-white);
+  padding: 1.5rem;
+  border-radius: 1rem;
+}
+
+/* Paragraphs */
+p {
+  font-size: 1em;
+  line-height: 1.5;
+  font-weight: 300;
+}
+
+/* Bold text */
+b {
+  color: var(--bright-orange);
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+/* Contact info */
+.contact-info {
+  padding: 0;
+}
+
+/* Footer */
+footer {
+  font-size: 0.8em;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+}
+
+/* Copilot Prompt: Add media queries that change the grid layouts to whether you're using a phone vs pc. Don't touch the HTML! You are allowed to move around any existing code if you need to place it in the query. */
+
+/* Mobile-first layout, with a desktop grid at wider viewport sizes. */
+
+@media (min-width: 700px) {
+  
+}

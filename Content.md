@@ -38,9 +38,10 @@ powersthornton4@gmail.com
 
 ## AstraLife Lander
 The future of social interaction.
+## AstraLife Logo
 
 ## Description
-AstraLife is a project I worked on during an internship at Apple. We spent every day designing and developing prototypes of deployable app ideas. My team proposed an idea for an alternate format social app—AstraLife. AstraLife would be the newest form of social platform: alternate realities.
+AstraLife is the newest generation of platform. Connect through your phone to meet, visit, and hang out with people in your area inside a simulated community hub. With a VR headset, your own room becomes the portal — friends, games, and spaces all overlaid onto the world you're already in. Prefer the outdoors? AstraLife's AR mode brings the same social world into your daily walks, Pokémon GO–style.
 
 
 

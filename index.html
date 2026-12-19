@@ -1,73 +1,55 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="The start of something great" />
-    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="The start of something great"/>
+    <link rel="stylesheet" href="style.css"/>
     <title>Powers, IV</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
     <link
       href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Sora:wght@100..800&display=swap"
-      rel="stylesheet"
-    />
+      rel="stylesheet"/>
     <script src="utilities.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
   </head>
   <body class="portfolio">
-    <button
-      id="light-dark-mode-toggle"
-      class="icon-button"
-      aria-label="Toggle light/dark mode"
-    >
-      <img
-        src="images-and-videos/Light-Dark-Mode-Icon.webp"
-        alt="Toggle light/dark mode"
-      />
-    </button>
     <header class="header">
-      <a href="#home" class="left-side">
-        <img
-          id="logo"
-          src="images-and-videos/IV-Logo-white-blue.webp"
-          alt="Powers, IV Logo"
-      /></a>
       <nav class="dropdown-menu">
-        <!-- <button
-          id="nav-bar" class="icon-button"
-          aria-haspopup="true"
-          aria-expanded="false"
-          aria-label="Navigation menu"
-        >
-          <img class="icon-button"
-            src="images-and-videos/More-Options-Icon.webp"
-            alt="Navigation menu"
-
-          />
-        </button> -->
-        <ul id="nav-menu" aria-label="Navigation menu" hidden>
+        <ul aria-label="Navigation menu">
           <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-      <a href="#home" class="right-side">
+      <a href="#home" class="left-side">
         <img
-          id="smile"
-          src="images-and-videos/smile.webp"
-          alt="me smiling"
-      /></a>
+          id="logo"
+          src="images-and-videos/IV-Logo-white-blue.webp"
+          alt="Powers, IV Logo"/></a>
+      <a href="#home" class="right-side">
+        <img id="smile" src="images-and-videos/smile.webp" alt="me smiling"/></a>
     </header>
-    <main>
+    <main class="main-content">
+      <button
+      id="light-dark-mode-toggle"
+      class="icon-button"
+      aria-label="Toggle light/dark mode"
+    >
+      <img
+        src="images-and-videos/Dark-Mode-Icon.webp"
+        alt="Toggle light/dark mode"/>
+    </button>
       <section id="home">
-        <h1 id="hero">
+        <h1 class="hero">
           <a class="hero-project-link" href="#projects"><b>Powers.</b></a>
         </h1>
-        <h1 id="hero">I want to change lives with design.</h1>
+        <h1 class="hero">I want to change lives with design.</h1>
       </section>
       <section id="about">
         <h2>About</h2>
-        <article class="body-text">
+        <section class="body-text">
           <p>
             I'm an Information Science major at MSU with a passion for design.
             My designs aim to impact hearts and minds—my favorite displays of
@@ -83,7 +65,7 @@
             peers. I apply design principles with Luau and Generative AI to make
             something more than slop.
           </p>
-        </article>
+        </section>
         <div class="phone-and-goal">
           <p id="goal">
             <b id="goal-text">My goal—</b> To create impactful designs that
@@ -92,8 +74,7 @@
           <video class="phone" id="astra-life" autoplay muted loop width="170">
             <source
               src="images-and-videos/AstraLife-Video.mp4"
-              type="video/mp4"
-            />
+              type="video/mp4"/>
             Your browser does not support this video.
           </video>
         </div>
@@ -129,8 +110,7 @@
           <a
             class="project-thumbnail"
             href="projects/astralife.html"
-            aria-label="AstraLife project"
-          >
+            aria-label="AstraLife project">
             <img
               src="images-and-videos/AstraLife-Logo.webp"
               alt="AstraLife logo"
@@ -150,11 +130,10 @@
           </div>
         </article>
         <article class="project-card">
-          <a class="project-thumbnail" aria-label="IV Logo">
+          <a class="project-thumbnail">
             <img
               src="images-and-videos/IV-Logo-gradient.webp"
-              alt="IV Logo White"
-            />
+              alt="IV Logo White"/>
           </a>
           <div class="project-copy">
             <h3>This Portfolio</h3>
